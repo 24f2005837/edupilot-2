@@ -1,0 +1,76 @@
+// Career tracks. Adding a new track = adding an entry here (no schema change needed).
+
+export const ROADMAPS = {
+  'web-developer': {
+    title: 'Web Developer',
+    milestones: [
+      { id: 'html', title: 'HTML5 & Accessibility', hours: 15, tags: ['HTML', 'Semantics', 'a11y'],
+        description: 'Semantic markup, forms, ARIA basics and keyboard navigation.' },
+      { id: 'css', title: 'Modern CSS & Tailwind', hours: 25, tags: ['Flexbox', 'Grid', 'Tailwind'],
+        description: 'Layouts with Flexbox/Grid, responsive design and utility-first styling.' },
+      { id: 'js', title: 'JavaScript & TypeScript', hours: 40, tags: ['ES6+', 'DOM', 'Async', 'TS'],
+        description: 'Core language, DOM, fetch/async-await, then typing with TypeScript.' },
+      { id: 'react', title: 'React & Next.js', hours: 40, tags: ['Components', 'Hooks', 'Routing'],
+        description: 'Components, state, hooks, routing and data fetching.' },
+      { id: 'backend', title: 'Node.js, APIs & Databases', hours: 35, tags: ['Express', 'REST', 'SQL'],
+        description: 'Build REST APIs with Express and store data in SQL/NoSQL databases.' },
+      { id: 'deploy', title: 'Git, Deployment & Portfolio', hours: 20, tags: ['Git', 'CI', 'Hosting'],
+        description: 'Version control, deploying apps and building 2–3 portfolio projects.' },
+    ],
+  },
+  'software-engineer': {
+    title: 'Software Engineer (DSA & Placements)',
+    milestones: [
+      { id: 'lang', title: 'One Language Deeply (Java/C++/Python)', hours: 25, tags: ['Syntax', 'OOP', 'STL/Collections'],
+        description: 'Pick one language and get comfortable with OOP and its standard library.' },
+      { id: 'basics', title: 'Arrays, Strings & Hashing', hours: 30, tags: ['Two pointers', 'Sliding window', 'HashMap'],
+        description: 'Most common interview patterns. Aim for 60+ easy/medium problems.' },
+      { id: 'linear', title: 'Linked Lists, Stacks & Queues', hours: 20, tags: ['Pointers', 'Monotonic stack'],
+        description: 'Pointer manipulation and stack/queue based problems.' },
+      { id: 'trees', title: 'Trees, BST & Heaps', hours: 30, tags: ['DFS', 'BFS', 'Priority queue'],
+        description: 'Traversals, recursion on trees and heap-based problems.' },
+      { id: 'graphs', title: 'Graphs', hours: 30, tags: ['BFS/DFS', 'Topo sort', 'Shortest path'],
+        description: 'Graph representations, traversals, Dijkstra, union-find.' },
+      { id: 'dp', title: 'Dynamic Programming', hours: 35, tags: ['Memoization', 'Tabulation'],
+        description: '1D/2D DP, knapsack, LIS, DP on strings.' },
+      { id: 'core', title: 'Core CS: OS, DBMS, CN, OOP', hours: 25, tags: ['Interviews', 'SQL'],
+        description: 'Revise core subjects commonly asked in placement interviews.' },
+    ],
+  },
+  'data-analyst': {
+    title: 'Data Analyst',
+    milestones: [
+      { id: 'excel', title: 'Excel / Google Sheets', hours: 15, tags: ['Formulas', 'Pivot tables'],
+        description: 'Cleaning data, lookups, pivot tables and basic charts.' },
+      { id: 'sql', title: 'SQL', hours: 30, tags: ['Joins', 'GROUP BY', 'Window functions'],
+        description: 'Querying, joining and aggregating data.' },
+      { id: 'python', title: 'Python for Data (Pandas)', hours: 35, tags: ['Pandas', 'NumPy'],
+        description: 'Loading, cleaning and transforming data in Python.' },
+      { id: 'stats', title: 'Statistics Basics', hours: 20, tags: ['Mean/Median', 'Distributions', 'A/B tests'],
+        description: 'Descriptive stats, probability and hypothesis testing.' },
+      { id: 'viz', title: 'Visualisation & BI (Power BI/Tableau)', hours: 25, tags: ['Dashboards', 'Storytelling'],
+        description: 'Building dashboards and presenting insights.' },
+      { id: 'projects', title: 'Portfolio Projects', hours: 25, tags: ['Case studies', 'GitHub'],
+        description: 'Two or three end-to-end analysis projects on real datasets.' },
+    ],
+  },
+  'ml-engineer': {
+    title: 'Machine Learning Engineer',
+    milestones: [
+      { id: 'python', title: 'Python & NumPy/Pandas', hours: 25, tags: ['Python', 'NumPy', 'Pandas'],
+        description: 'Python fluency and data handling libraries.' },
+      { id: 'math', title: 'Math for ML', hours: 30, tags: ['Linear algebra', 'Probability', 'Calculus'],
+        description: 'Just enough maths to understand how models learn.' },
+      { id: 'classic', title: 'Classical ML (scikit-learn)', hours: 35, tags: ['Regression', 'Trees', 'Evaluation'],
+        description: 'Supervised/unsupervised learning and model evaluation.' },
+      { id: 'dl', title: 'Deep Learning (PyTorch)', hours: 40, tags: ['Neural nets', 'CNN', 'Transformers'],
+        description: 'Neural networks, training loops and common architectures.' },
+      { id: 'mlops', title: 'Deploying Models', hours: 20, tags: ['APIs', 'Docker'],
+        description: 'Serving a model behind an API and basic MLOps.' },
+      { id: 'projects', title: 'Portfolio Projects', hours: 25, tags: ['Kaggle', 'GitHub'],
+        description: 'End-to-end ML projects with clear write-ups.' },
+    ],
+  },
+};
+
+export const TRACK_OPTIONS = Object.entries(ROADMAPS).map(([id, r]) => ({ id, title: r.title }));
